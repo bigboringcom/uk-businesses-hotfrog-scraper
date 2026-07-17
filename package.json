@@ -1,0 +1,15 @@
+{
+  "name": "uk-businesses-hotfrog-scraper",
+  "version": "1.0.0",
+  "description": "Extracts UK businesses with phone, address, website from Hotfrog UK. Covers dentists, plumbers, restaurants, legal and healthcare.",
+  "main": "src/main.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/main.js"
+  },
+  "dependencies": {
+    "apify": "^3.2.0",
+    "cheerio": "^1.0.0-rc.12",
+    "crawlee": "^3.9.0"
+  }
+}

@@ -1,0 +1,29 @@
+{
+    "actorSpecification": 1,
+    "name": "uk-businesses-hotfrog-scraper",
+    "title": "UK Business Directory Scraper (Hotfrog)",
+    "description": "Extracts UK businesses with phone, address, website from Hotfrog UK. Covers dentists, plumbers, restaurants, legal and healthcare.",
+    "version": "1.0",
+    "meta": {
+        "templateId": "project-cheerio-crawler",
+        "generatedBy": "Kiro with Claude Sonnet 4"
+    },
+    "dockerfile": "./Dockerfile",
+    "pricing": {
+        "pricingModel": "PAY_PER_RESULT",
+        "pricePerDatasetItem": 0.005
+    },
+    "storages": {
+        "dataset": "./dataset_schema.json",
+        "keyValueStore": "./key_value_store_schema.json"
+    },
+    "webServerSchema": "./openapi.json",
+    "usesStandbyMode": true,
+    "output": "./output_schema.json",
+    "categories": [
+        "LEAD_GENERATION",
+        "BUSINESS"
+    ],
+    "seoTitle": "UK Business Directory Scraper | British Company Contacts API",
+    "seoDescription": "Extract UK businesses with phone, address, website from Hotfrog UK. Covers dentists, plumbers, restaurants, legal and healthcare. Pay per result."
+}
